@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.pyo
+inventory.log
+inventory_data.json
